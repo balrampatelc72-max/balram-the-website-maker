@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balram - Your Website Maker</title>
+    <style>
+        /* Global styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff7f50, #ff6347, #ff1493, #9932cc);
+            background-size: 400% 400%;
+            animation: gradientBackground 10s ease infinite;
+            color: white;
+            text-align: center;
+        }
+
+        @keyframes gradientBackground {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-top: 50px;
+        }
+
+        p {
+            font-size: 1.2em;
+        }
+
+        .pricing-section {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .pricing-card {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        .pricing-card h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .pricing-card p {
+            font-size: 1.5em;
+            margin-bottom: 20px;
+        }
+
+        .pricing-card button {
+            background-color: #ff6347;
+            color: white;
+            font-size: 1.2em;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .pricing-card button:hover {
+            background-color: #ff4500;
+        }
+
+        .contact-section {
+            margin-top: 50px;
+        }
+
+        .contact-button {
+            background-color: #9932cc;
+            color: white;
+            font-size: 1.2em;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            margin: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: #8a2be2;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #dcdcdc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hi, I'm Balram – Your Website Maker!</h1>
+        <p>Welcome! I specialize in creating stunning, functional websites for businesses, online shops, and more! Let’s work together to build the perfect website for you.</p>
+
+        <div class="pricing-section">
+            <div class="pricing-card">
+                <h3>Normal Websites</h3>
+                <p>₹100 - ₹200</p>
+                <button onclick="alert('Let’s get started! Contact me for Normal Website!')">Contact Me</button>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Premium Designs</h3>
+                <p>₹200 - ₹500</p>
+                <button onclick="alert('Let’s get started! Contact me for Premium Website Design!')">Contact Me</button>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <h2>Contact Me</h2>
+            <a href="tel:+919685183858">
+                <button class="contact-button">Call Me - +91 9685183858</button>
+            </a>
+            <a href="mailto:balrampatelc72@gmail.com">
+                <button class="contact-button">Email Me - balrampatelc72@gmail.com</button>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Balram. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
